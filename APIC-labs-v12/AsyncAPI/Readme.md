@@ -431,7 +431,7 @@ EVENT ENDPOINT MANAGEMENT. - API CONNECT INTEGRATION
 First login to DEV Portal as user administrator .
 Password can get using the command below.
 
-oc get secret apim-demo--dceadcab-admin-secret -n cp4i-apic -o jsonpath='{.data.password}' | base64 -d
+oc get secret $(oc get secrets -n cp4i-apic | grep admin-secret | awk '{print$1}') -n cp4i-apic -o jsonpath='{.data.password}' | base64 -d
 
 After logging into the dev portal as administrator, create user dpadmin, passw0rd.
 
