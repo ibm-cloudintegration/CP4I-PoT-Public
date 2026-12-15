@@ -436,7 +436,7 @@ oc get secret $(oc get secrets -n cp4i-apic | grep admin-secret | awk '{print$1}
 After logging into the dev portal as administrator, create user dpadmin, passw0rd.
 
 — now create secret in event-automation
-oc create secret generic devportal-api-secret --from-literal="apim-key”=“dpadmin:passw0rd” -n event-automation 
+oc create secret generic devportal-api-secret --from-literal="key”=“dpadmin:passw0rd” -n event-automation 
 
 
 — Get apim-demo-mgmt-devportal-admin-client secret from cp4i-apic then create devportal-ca secret in event-automation
