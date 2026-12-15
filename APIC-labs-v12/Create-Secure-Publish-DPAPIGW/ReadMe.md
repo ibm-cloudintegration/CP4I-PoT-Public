@@ -130,34 +130,43 @@ You will be importing the backend REST API definition into IBM API Connect Studi
 
 ## 3a. Create project <a name="create-project"></a>
 
-1. Click **Create New Project**.
+1. Click **Create**.
 ![alt text](images/image-6.png)
 
-	Name it customer-database-agw, where agw stands for the API Gateway. <br>
+Clicn **Project** tile. <br>
 ![alt text](images/image-6a.png)
 
-1.  Open the project customer-database-agw. 
+Enter, <br>
+Project Name: **customer-database-agw**, where agw stands for the API Gateway. <br>
+Description: Deploying to DataPower API Gateway (optional) <br>
 ![alt text](images/image-6b.png)
+
+Click **\<Create\>** <br>
+
+![alt text](images/image-6c.png)
+
+<br>
 
 
 ## 3b. Add API <a name="add-api"></a>
 
-1. Click "Add API"
-![alt text](images/image-6c.png)
+1. Create API <br>
 
-1. Click "Import". 
-![alt text](images/image-6d.png)
+Click on the"API" tile. <br>
 
-1. Click on "drag and drop" 
+![alt text](./images/image-6d.png)
+
 ![alt text](./images/image-6e.png)
 
-1. Select Customer_Database-1.0.0.yaml <br>
+Click on "drag and drop" 
+
+Select Customer_Database-1.0.0.yaml <br>
 ![alt text](./images/image-6f.png)
 
-1. Click \<Create\>. <br>
+Your backend REST API has been imported successfully. <br>
 ![alt text](./images/image-6g.png)
 
-	Your backend REST API has been imported successfully. <br>
+
 
 
 ## 3c. Configure DataPower API Gateway Policy<a name="config-api-gateway-policy"></a>
