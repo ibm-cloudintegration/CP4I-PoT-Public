@@ -152,69 +152,69 @@ Click **\<Create\>** <br>
 
 1. Create API <br>
 
-Click on the"API" tile. <br>
+	Click on the"API" tile. <br>
 
-![alt text](./images/image-6d.png)
+	![alt text](./images/image-6d.png)
 
-![alt text](./images/image-6e.png)
+	![alt text](./images/image-6e.png)
 
-Click on "drag and drop" 
+1. Click on "drag and drop" 
 
-Select Customer_Database-1.0.0.yaml <br>
-![alt text](./images/image-6f.png)
+	Select Customer_Database-1.0.0.yaml <br>
+	![alt text](./images/image-6f.png)
 
-Your backend REST API has been imported successfully. <br>
-![alt text](./images/image-6g.png)
+	Your backend REST API has been imported successfully. <br>
+	![alt text](./images/image-6g.png)
 
 
 ## 3c. Configure Security<a name="config-api-security"></a>
 
-Click the Components section
+1. Click the Components section
 
-![alt text](images/image-9a.png)
+	![alt text](images/image-9a.png)
 
-Scroll down to **Security Scheme** section, and Click **\<Add security scheme\>**. <br>
+1. Scroll down to **Security Scheme** section, and Click **\<Add security scheme\>**. <br>
 
-![alt text](images/image-9b.png)
+	![alt text](images/image-9b.png)
 
-Add "X-IBM-Client-Id". <br>
-![alt text](images/image-9c.png)
+1. Add "X-IBM-Client-Id". <br>
+	![alt text](images/image-9c.png)
 
-Similarly, add "X-IBM-Client-Secret". <br>
-![alt text](images/image-9d.png)
+1.	Similarly, add "X-IBM-Client-Secret". <br>
+	![alt text](images/image-9d.png)
 
-![alt text](images/image-9e.png)
+	![alt text](images/image-9e.png)
 
 
-Now scroll to the top then click "Security" section. <br>
-![alt text](images/image-9f.png)
+1. Now scroll to the top then click "Security" section. <br>
+	![alt text](images/image-9f.png)
 
-Click on <\Add Security Schema\>. <br>
-![alt text](images/image-9g.png)
+1. Click on <\Add Security Schema\>. <br>
+	![alt text](images/image-9g.png)
 
-First, select both apikeys, then click on <\Create AND group (2 selected)\> button. <br>
+1. First, select both apikeys, then click on <\Create AND group (2 selected)\> button. <br>
 ![alt text](images/image-9h.png)
 
-Now, click <\Add\>. <br>
-![alt text](images/image-9i.png)
+1. Now, click <\Add\>. <br>
+	![alt text](images/image-9i.png)
 
-![alt text](images/image-9j.png)
+	![alt text](images/image-9j.png)
 
 <br>
 
 
 ## 3d. Configure DataPower API Gateway Policy<a name="config-api-gateway-policy"></a>
 
+1. Click the policy under 
 ![alt text](./images/image-7a.png)
 
 1. Click on "Invoke" policy. <br>
 ![alt text](./images/image-7b.png)
 
-Replace **$(request.path)** with **$(api.operation.path)** at the end of the backend URL. <br>
+1. Replace **\$(request.path)** with **\$(api.operation.path)** at the end of the backend URL. <br>
 ![alt text](./images/image-7d.png)
 
-
-
+<br>
 
 
 # 4. Publish API<a name="publish-api"></a>
@@ -228,10 +228,17 @@ Here, you will publish the API to IBM DataPower API Gateway and Developer Portal
 
 	![alt text](./images/image-20.png)
 
-1. Click on Catalog button. Don't worry if that little window disappears quickly, you should be able to access the Catalog through Manage section in the left. <br>
+	![alt text](images/image-20a.png)
+
+
+1. Click on Catalog button.  <br>
 ![alt text](./images/image-21.png)
 
-1. Navigate to the Portal Section under Catalog Settings, then click on the Portal URL. <br>
+	Don't worry if that little window disappears quickly, you should be able to access the Catalog through Home (or) Manage icons in the left. <br>
+
+	![alt text](images/image-21a.png)
+
+	Navigate to the Portal Section under Catalog Settings, then click on the Portal URL. <br>
 ![alt text](./images/image-22.png)
 
 <br>
