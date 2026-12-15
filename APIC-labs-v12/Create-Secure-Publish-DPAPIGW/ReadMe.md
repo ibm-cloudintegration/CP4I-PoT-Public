@@ -133,26 +133,25 @@ You will be importing the backend REST API definition into IBM API Connect Studi
 1. Click **Create**.
 ![alt text](images/image-6.png)
 
-Clicn **Project** tile. <br>
-![alt text](images/image-6a.png)
+1. Clicn **Project** tile. <br>
 
-Enter, <br>
+	![alt text](images/image-6a.png)
+
+1. Enter, <br>
 Project Name: **customer-database-agw**, where agw stands for the API Gateway. <br>
-Description: Deploying to DataPower API Gateway (optional) <br>
+Description: **Customer Database for DataPower Api Gateway** (optional) <br>
 ![alt text](images/image-6b.png)
 
-Click **\<Create\>** <br>
+1. Click **\<Create\>** <br>
 
-![alt text](images/image-6c.png)
+	![alt text](images/image-6c.png)
 
 <br>
 
 
 ## 3b. Add API <a name="add-api"></a>
 
-1. Create API <br>
-
-	Click on the"API" tile. <br>
+1. Click on the"API" tile. <br>
 
 	![alt text](./images/image-6d.png)
 
@@ -184,7 +183,6 @@ Click **\<Create\>** <br>
 	![alt text](images/image-9d.png)
 
 	![alt text](images/image-9e.png)
-
 
 1. Now scroll to the top then click "Security" section. <br>
 	![alt text](images/image-9f.png)
@@ -239,7 +237,7 @@ Here, you will publish the API to IBM DataPower API Gateway and Developer Portal
 	![alt text](images/image-21a.png)
 
 	Navigate to the Portal Section under Catalog Settings, then click on the Portal URL. <br>
-![alt text](./images/image-22.png)
+	![alt text](./images/image-22.png)
 
 <br>
 
@@ -250,8 +248,9 @@ Here, you will publish the API to IBM DataPower API Gateway and Developer Portal
 ![alt text](./images/image-23.png)
 
 1. Click on \<Sign up\> button. <br>
-![alt text](./images/image-24.png)
-![alt text](./images/image-25.png)
+	![alt text](./images/image-24.png)
+
+	![alt text](./images/image-25.png)
 
 1. Login as student(n) now. <br>
 ![alt text](./images/image-26.png)
