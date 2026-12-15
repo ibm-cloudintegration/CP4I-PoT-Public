@@ -167,70 +167,54 @@ Your backend REST API has been imported successfully. <br>
 ![alt text](./images/image-6g.png)
 
 
+## 3c. Configure Security<a name="config-api-security"></a>
+
+Click the Components section
+
+![alt text](images/image-9a.png)
+
+Scroll down to **Security Scheme** section, and Click **\<Add security scheme\>**. <br>
+
+![alt text](images/image-9b.png)
+
+Add "X-IBM-Client-Id". <br>
+![alt text](images/image-9c.png)
+
+Similarly, add "X-IBM-Client-Secret". <br>
+![alt text](images/image-9d.png)
+
+![alt text](images/image-9e.png)
 
 
-## 3c. Configure DataPower API Gateway Policy<a name="config-api-gateway-policy"></a>
+Now scroll to the top then click "Security" section. <br>
+![alt text](images/image-9f.png)
 
-1. Click (+) sign next to "Policy Sequence". <br>
+Click on <\Add Security Schema\>. <br>
+![alt text](images/image-9g.png)
+
+First, select both apikeys, then click on <\Create AND group (2 selected)\> button. <br>
+![alt text](images/image-9h.png)
+
+Now, click <\Add\>. <br>
+![alt text](images/image-9i.png)
+
+![alt text](images/image-9j.png)
+
+<br>
+
+
+## 3d. Configure DataPower API Gateway Policy<a name="config-api-gateway-policy"></a>
+
 ![alt text](./images/image-7a.png)
 
-1. Select "DataPower API Gateway", and name the policy as "customer-database-agw-policy", then select the API using the drop-down. <br>
-Click \<Add\>.
+1. Click on "Invoke" policy. <br>
 ![alt text](./images/image-7b.png)
 
-1. Click on "Invoke" policy. <br>
-![alt text](./images/image-7c.png)
-
-	Append **$(api.operation.path)** at the end of the backend URL. <br>
+Replace **$(request.path)** with **$(api.operation.path)** at the end of the backend URL. <br>
 ![alt text](./images/image-7d.png)
 
 
 
-## 3d. Configure CORS<a name="config-api-cors"></a>
-
-1. Click on the API Customer_Database under APIs section (left), then scroll down and click on CORS (Cross-Origin Resource Sharing). <br>
-
-1. Click <\Add\>. <br>
-![alt text](./images/image-8a.png)
-
-1. Enter name, namespace (project), then click <\Add\>. <br>
-![alt text](./images/image-8b.png)
-
-1. Edit CORS. <br>
-![alt text](./images/image-8c.png)
-
-	SCROLL down, and uncheck "Expose headers", then Save. <br>
-![alt text](./images/image-8d.png)
-
-
-## 3e. Configure Security<a name="config-api-security"></a>
-
-1. Click the Components section
-Scroll down to "Components" section, then on the right side again scroll down to "Security Schemas" section. <br>
-
-1. Click <\Add Security Schema\>. <br>
-![alt text](./images/image-9a.png)
-
-1. Add "X-IBM-Client-Id". <br>
-![alt text](./images/image-9b.png)
-
-1. Similarly, add "X-IBM-Client-Secret". <br>
-![alt text](./images/image-9c.png)
-
-1. Now, click "Security" section and then click on <\Add Security Schema\>. <br>
-![alt text](./images/image-9d.png)
-
-	First, select both apikeys, then click on <\Create AND group (2 selected)\> button. <br>
-![alt text](./images/image-9e.png)
-
-
-	Now, click <\Add\>. <br>
-	![alt text](./images/image-9f.png) <br>
-
-	![alt text](./images/image-9g.png)
-
-
-<br>
 
 
 # 4. Publish API<a name="publish-api"></a>
