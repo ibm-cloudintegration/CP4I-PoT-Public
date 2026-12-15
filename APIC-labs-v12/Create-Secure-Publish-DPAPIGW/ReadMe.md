@@ -11,10 +11,10 @@
 - [2. IBM App Connect - Deploying the backend REST Service](#deploy)
 - [3. Import an API into the Developer Workspace](#import_api)
 	* [3a. Create project](#create-project)
-	* [3b. Add API ](#add-api)
-	* [3c. Configure DataPower API Gateway Policy](#config-api-gateway-policy)
-	* [3d. Configure CORS](#config-api-cors)
-	* [3e. Configure Security](#config-api-security)
+	* [3b. Create API ](#add-api)
+	* [3c. Configure Security](#config-api-security)	
+	* [3d. Configure DataPower API Gateway Policy](#config-api-gateway-policy)
+
 - [4. Publish API](#publish-api)
 - [5. API Connect Developer Portal<](#devportal)
 	* [5a. Subscribe API](#devportal-subscribe)
@@ -149,11 +149,13 @@ Description: **Customer Database for DataPower Api Gateway** (optional) <br>
 <br>
 
 
-## 3b. Add API <a name="add-api"></a>
+## 3b. Create API <a name="add-api"></a>
 
-1. Click on the"API" tile. <br>
+1. Click on the "API" tile. <br>
 
 	![alt text](./images/image-6d.png)
+
+	Fill in the values as below. <br>
 
 	![alt text](./images/image-6e.png)
 
