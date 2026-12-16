@@ -157,14 +157,24 @@ Description: **Customer Database for DataPower Api Gateway** (optional) <br>
 
 	Fill in the values as below. <br>
 
-	![alt text](./images/image-6e.png)
-
-1. Click on "drag and drop" 
+	Click on "drag and drop" 
 
 	Select Customer_Database-1.0.0.yaml <br>
 	![alt text](./images/image-6f.png)
 
+	![alt text](./images/image-6e.png)
+	
+	Clicn **\<Next\>** <br>
+
+	Select gateway as **"DataPower API Gateway"**, <br>
+	Policy Sequence Name: **customer-database-agw-policy** <br>
+
+	![alt text](image-1.png)
+
+	Clicn **\<Create\>** <br>
+
 	Your backend REST API has been imported successfully. <br>
+	
 	![alt text](./images/image-6g.png)
 
 
@@ -331,7 +341,7 @@ Congratulations, you have completed the **Create, Secure, publish, subscribe, an
 
 -   Create an API by importing an OpenAPI definition for an existing REST service
 
--   Configure ClientID/Secret Security, endpoints, CORS, and proxy to invoke endpoint
+-   Configure ClientID/Secret Security, endpoints, and proxy to invoke endpoint
 
 -   Publish an API for developers
 
