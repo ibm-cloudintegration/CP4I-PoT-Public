@@ -11,11 +11,9 @@
 - [2. IBM App Connect - Deploying the backend REST Service](#deploy)
 - [3. Import an API into the Developer Workspace](#import_api)
 	* [3a. Create project](#create-project)
-	* [3b. Add API ](#add-api)
-	* [3c. Rename API ](#rename-api)
+	* [3b. Create API ](#add-api)
+	* [3c. Configure Security](#config-api-security)
 	* [3d. Configure DataPower Nano Gateway Policy](#config-api-gateway-policy)
-	* [3e. Configure CORS](#config-api-cors)
-	* [3f. Configure Security](#config-api-security)
 - [4. Publish API](#publish-api)
 - [5. API Connect Developer Portal<](#devportal)
 	* [5a. Subscribe API](#devportal-subscribe)
@@ -124,6 +122,9 @@ You will be importing the backend REST API definition into IBM API Connect Studi
 1. We are now able to begin to create APIs and Products.  Click **API Studio**
 ![alt text](images/image-5.png)
 
+
+## 3a. Create Project <a name="create-project"></a>
+
 1. Click **Create**.
 ![alt text](images/image-6.png)
 
@@ -134,14 +135,14 @@ You will be importing the backend REST API definition into IBM API Connect Studi
 Project Name: **customer-database-agw**, where ngw stands for the Nano Gateway. <br>
 Description: **Customer Database for DataPower Nano Gateway** (optional) <br>
 
-![alt text](images/image-6b.png)
+	![alt text](images/image-6b.png)
 
-Click **\<Create\>**. <br>
+	Click **\<Create\>**. <br>
 
-![alt text](images/image-6c.png)
+	![alt text](images/image-6c.png)
 
 
-<br> <br>
+<br>
 
 ## 3b. Create API <a name="add-api"></a>
 
@@ -217,7 +218,6 @@ Click **\<Create\>**. <br>
 
 
 
-
 ## 3d. Configure DataPower API Gateway Policy<a name="config-api-gateway-policy"></a>
 
 1. Click the policy under 
@@ -231,11 +231,6 @@ Click **\<Create\>**. <br>
 ![alt text](./images/image-7c.png)
 
 <br>
-
-
-
-
-
 
 
 
@@ -254,7 +249,7 @@ Here, you will publish the API to IBM DataPower Nano Gateway and Developer Porta
 ![alt text](./images/image-21.png)
 
 
-Don't worry if that little window disappears quickly, you should be able to access the Catalog through Home (or) Manage icons in the left. <br>
+	Don't worry if that little window disappears quickly, you should be able to access the Catalog through Home (or) Manage icons in the left. <br>
 
 	![alt text](images/image-21a.png)
 
@@ -278,7 +273,7 @@ Don't worry if that little window disappears quickly, you should be able to acce
 ![alt text](./images/image-26.png)
 
 
-1. THis is the Developer Portal Welcome page. <br>
+1. This is the Developer Portal Welcome page. <br>
 ![alt text](./images/image-27.png)
 
 1. Click on "API Products". <br>
@@ -361,7 +356,7 @@ Congratulations, you have completed the **Create, Secure, publish, subscribe, an
 
 -   Create an API by importing an OpenAPI definition for an existing REST service
 
--   Configure ClientID/Secret Security, endpoints, CORS, and proxy to invoke endpoint
+-   Configure ClientID/Secret Security, endpoints, and proxy to invoke endpoint
 
 -   Publish an API to IBM DataPower Nano Gateway, and to a Developer Portal to socialize the API for developers to consume the API.
 
