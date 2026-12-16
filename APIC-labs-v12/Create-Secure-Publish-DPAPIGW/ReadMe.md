@@ -140,6 +140,7 @@ You will be importing the backend REST API definition into IBM API Connect Studi
 1. Enter, <br>
 Project Name: **customer-database-agw**, where agw stands for the API Gateway. <br>
 Description: **Customer Database for DataPower Api Gateway** (optional) <br>
+
 ![alt text](images/image-6b.png)
 
 1. Click **\<Create\>** <br>
@@ -155,6 +156,8 @@ Description: **Customer Database for DataPower Api Gateway** (optional) <br>
 
 	![alt text](./images/image-6d.png)
 
+	![alt text](images/image-6i.png)
+
 	Fill in the values as below. <br>
 
 	Click on "drag and drop" 
@@ -169,7 +172,7 @@ Description: **Customer Database for DataPower Api Gateway** (optional) <br>
 	Select gateway as **"DataPower API Gateway"**, <br>
 	Policy Sequence Name: **customer-database-agw-policy** <br>
 
-	![alt text](image-1.png)
+	![alt text](images/image-6h.png)
 
 	Clicn **\<Create\>** <br>
 

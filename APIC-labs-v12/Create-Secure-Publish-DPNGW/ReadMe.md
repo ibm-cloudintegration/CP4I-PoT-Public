@@ -106,7 +106,7 @@ First, you will deploy a Customer Database REST service and then you will downlo
 
 # 3. IBM Api Connect - Import backend REST API <a name="import_api"></a>
 
-You will be importing the backend REST API definition into IBM API Connect Studio, then you will configure the API to enable Security, CORS, and finally publish the API to community. <br>
+You will be importing the backend REST API definition into IBM API Connect Studio, then you will configure the API to enable Security, and finally publish the API to community. <br>
 
 1. Navigate to the API Connect instance.
 
@@ -124,39 +124,57 @@ You will be importing the backend REST API definition into IBM API Connect Studi
 1. We are now able to begin to create APIs and Products.  Click **API Studio**
 ![alt text](images/image-5.png)
 
-
-
-## 3a. Create project <a name="create-project"></a>
-
-1. Click **Create New Project**.
+1. Click **Create**.
 ![alt text](images/image-6.png)
 
-	Name it customer-database-ngw, where ngw stands for the Nano Gateway. <br>
-![alt text](images/image-6a.png)
+1. Clicn **Project** tile. <br>
+	![alt text](images/image-6a.png)
 
+1. Enter, <br>
+Project Name: **customer-database-agw**, where ngw stands for the Nano Gateway. <br>
+Description: **Customer Database for DataPower Nano Gateway** (optional) <br>
 
-1.  Open the project customer-database-ngw. 
 ![alt text](images/image-6b.png)
 
+Click **\<Create\>**. <br>
+
+![alt text](images/image-6c.png)
+
+
+<br><br>
 
 ## 3b. Add API <a name="add-api"></a>
 
-1. Click "Add API"
-![alt text](images/image-6c.png)
+	Click **API**. <br>
 
-1. Click "Import". 
-![alt text](images/image-6d.png)
+	![alt text](images/image-6d.png)
 
-1. Click on "drag and drop" 
-![alt text](./images/image-6e.png)
 
-1. Select Customer_Database-1.0.0.yaml <br>
-![alt text](./images/image-6f.png)
+	![alt text](images/image-6i.png)
 
-1. Click \<Create\>. <br>
-![alt text](./images/image-6g.png)
+	Fill in the values as below. <br>
+
+	Click on "drag and drop" 
+
+	Select Customer_Database-1.0.0.yaml <br>
+	![alt text](./images/image-6f.png)
+
+![alt text](image.png)
+
+	![alt text](./images/image-6e.png)
+	
+	Clicn **\<Next\>** <br>
+
+	Select gateway as **"DataPower API Gateway"**, <br>
+	Policy Sequence Name: **customer-database-agw-policy** <br>
+
+	![alt text](images/image-6h.png)
+
+	Clicn **\<Create\>** <br>
 
 	Your backend REST API has been imported successfully. <br>
+	
+	![alt text](./images/image-6g.png)
 
 
 ## 3c. Rename the API <a name="rename-api"></a>
