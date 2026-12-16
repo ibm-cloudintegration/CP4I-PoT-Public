@@ -141,25 +141,27 @@ Click **\<Create\>**. <br>
 ![alt text](images/image-6c.png)
 
 
-<br><br>
+<br> <br>
 
-## 3b. Add API <a name="add-api"></a>
+## 3b. Create API <a name="add-api"></a>
 
-	Click **API**. <br>
+
+1.	Click **API**. <br>
 
 	![alt text](images/image-6d.png)
 
-
+	Click **REST**. <br>
 	![alt text](images/image-6i.png)
 
-	Fill in the values as below. <br>
+	Click "Choose from file". <br>
 
+	
 	Click on "drag and drop" 
 
 	Select Customer_Database-1.0.0.yaml <br>
 	![alt text](./images/image-6f.png)
 
-![alt text](image.png)
+	Fill in the values as below. <br>
 
 	![alt text](./images/image-6e.png)
 	
@@ -177,22 +179,45 @@ Click **\<Create\>**. <br>
 	![alt text](./images/image-6g.png)
 
 
-## 3c. Rename the API <a name="rename-api"></a>
-![alt text](images/image-43.png)
 
-Change the name to customer-database-ngw, then click \<Update\>.
+## 3c. Configure Security<a name="config-api-security"></a>
 
-![alt text](images/image-43a.png)
+1. Click the Components section
 
-## 3d. Configure API - Add Gateway Policy<a name="config-api-gateway-policy"></a>
+	![alt text](images/image-9a.png)
 
-1. Click (+) sign next to "Policy Sequence". <br>
-![alt text](./images/image-7a.png)
+1. Scroll down to **Security Scheme** section, and Click **\<Add security scheme\>**. <br>
+
+	![alt text](images/image-9b.png)
+
+1. Add "X-IBM-Client-Id". <br>
+	![alt text](images/image-9c.png)
+
+1.	Similarly, add "X-IBM-Client-Secret". <br>
+	![alt text](images/image-9d.png)
+
+	![alt text](images/image-9e.png)
+
+1. Now scroll to the top then click "Security" section. <br>
+	![alt text](images/image-9f.png)
 
 
-1. Select "DataPower Nano Gateway", and name the policy as "customer-database-ngw-policy", then select the API using the drop-down. <br>
-Click \<Add\>.
-![alt text](./images/image-7b.png)
+1. Click on <\Add Security Schema\>. <br>
+	![alt text](images/image-9g.png)
+
+1. First, select both apikeys, then click on <\Create AND group (2 selected)\> button. <br>
+![alt text](images/image-9h.png)
+
+1. Now, click <\Add\>. <br>
+	![alt text](images/image-9i.png)
+
+	![alt text](images/image-9j.png)
+
+<br>
+
+
+
+
 
 
 1. Click on "Invoke" policy. <br>

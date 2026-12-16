@@ -181,6 +181,7 @@ Description: **Customer Database for DataPower Api Gateway** (optional) <br>
 	![alt text](./images/image-6g.png)
 
 
+
 ## 3c. Configure Security<a name="config-api-security"></a>
 
 1. Click the Components section
