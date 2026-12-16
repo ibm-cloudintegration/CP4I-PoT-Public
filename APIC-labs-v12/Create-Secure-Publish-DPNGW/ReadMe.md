@@ -218,6 +218,25 @@ Click **\<Create\>**. <br>
 
 
 
+## 3d. Configure DataPower API Gateway Policy<a name="config-api-gateway-policy"></a>
+
+1. Click the policy under 
+![alt text](./images/image-7a.png)
+
+1. Click on "Invoke" policy, and make sure the URL is populated and it starts with double quotes. <br>
+![alt text](./images/image-7b.png)
+
+
+1. Make sure **& $relativeUrl('request')** is at end of the backend URL. <br>
+![alt text](./images/image-7c.png)
+
+<br>
+
+
+
+
+
+
 
 
 # 4. Publish API<a name="publish-api"></a>
@@ -231,11 +250,17 @@ Here, you will publish the API to IBM DataPower Nano Gateway and Developer Porta
 
 	![alt text](./images/image-20.png)
 
-1. Click on Catalog button. Don't worry if that little window disappears quickly, you should be able to access the Catalog through Manage section in the left. <br>
+1. Click on Catalog button.  <br>
 ![alt text](./images/image-21.png)
 
-1. Navigate to the Portal Section under Catalog Settings, then click on the Portal URL. <br>
-![alt text](./images/image-22.png)
+
+Don't worry if that little window disappears quickly, you should be able to access the Catalog through Home (or) Manage icons in the left. <br>
+
+	![alt text](images/image-21a.png)
+
+	Navigate to the Portal Section under Catalog Settings, then click on the Portal URL. <br>
+	![alt text](./images/image-22.png)
+
 
 <br>
 
